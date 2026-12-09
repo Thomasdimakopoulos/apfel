@@ -26,8 +26,6 @@ import json
 import math
 import sys
 
-import utils.transport
-import utils.session
 PROTOCOL_VERSION = "2025-06-18"
 SERVER_NAME = "apfel-calc"
 SERVER_VERSION = "1.0.0"
